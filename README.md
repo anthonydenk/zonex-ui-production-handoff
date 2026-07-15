@@ -85,6 +85,6 @@ Values described as simulated, modeled, planning, prototype, or unresolved are i
 
 ## Production swap boundary
 
-This is a completed frontend design prototype, not a backend deployment. A production agent should retain the deployed authentication, authorization, APIs, Supabase/RLS, source governance, and canonical route handlers; replace the current presentation layer with this system; and map each renderer to the live response types. Do not copy prototype fixtures or simulated Eddie responses into production.
+This is a completed frontend design prototype, not a backend deployment. A remote implementation agent should use its own destination repository's existing authentication, authorization, live-feed clients, APIs, source governance, and canonical route handlers; replace the current presentation layer with this system; and map each renderer to the live response types. Supabase is explicitly out of scope and must not be introduced. Do not copy prototype fixtures or simulated Eddie responses into the destination application.
 
 The final page-assessment and QA disposition is documented in [`../ZONEX_MOTION_3JS_AND_PAGE_ALIGNMENT_AUDIT_2026-07-15.md`](../ZONEX_MOTION_3JS_AND_PAGE_ALIGNMENT_AUDIT_2026-07-15.md). It separates frontend-complete behavior from backend-, workflow-, and data-gated production work.
